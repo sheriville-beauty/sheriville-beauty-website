@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5efe5">
+  <title>SHERIVILLE BEAUTY | Luxury Beauty Essentials</title>
+  <meta name="description" content="Discover skincare, body care, beauty accessories and fragrance at SHERIVILLE BEAUTY.">
+  <style>
+    :root{--cream:#f7f2e9;--paper:#fffdf9;--gold:#b28a4b;--gold2:#d7bd8d;--brown:#38271f;--muted:#786b60;--line:#e8dfd2}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--brown);font-family:Arial,Helvetica,sans-serif}
+    a{color:inherit;text-decoration:none}button,input{font:inherit}.announcement{background:var(--brown);color:#f9f1e5;text-align:center;padding:10px 16px;font-size:12px;letter-spacing:1.5px}
+    header{position:sticky;top:0;z-index:10;background:#fffdf9ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{max-width:1200px;margin:auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-family:Georgia,serif;font-size:23px;letter-spacing:2.2px;font-weight:bold}.brand span{display:block;font:10px Arial,sans-serif;letter-spacing:4px;color:var(--gold);margin-top:5px}
+    .links{display:flex;gap:25px;font-size:12px;letter-spacing:1px;text-transform:uppercase}.links a:hover{color:var(--gold)}
+    .cart-btn,.btn{border:0;background:var(--brown);color:white;padding:12px 18px;cursor:pointer;letter-spacing:1px;font-size:11px;text-transform:uppercase}.cart-btn{white-space:nowrap}.btn.gold{background:var(--gold);color:#fff}.btn.outline{background:transparent;border:1px solid var(--gold);color:var(--brown)}
+    .hero{max-width:1200px;margin:28px auto 0;padding:0 24px}.hero-inner{min-height:480px;background:linear-gradient(90deg,rgba(34,23,17,.76),rgba(34,23,17,.12)),url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1800&q=85') center/cover;border-radius:4px;display:flex;align-items:center;padding:clamp(28px,7vw,88px);color:white}
+    .hero-copy{max-width:520px}.eyebrow{color:var(--gold2);font-size:11px;letter-spacing:3px;text-transform:uppercase}.hero h1{font:clamp(42px,6vw,72px)/1.02 Georgia,serif;font-weight:normal;margin:18px 0}.hero p{font-size:15px;line-height:1.8;color:#f4eee6;max-width:410px;margin-bottom:28px}
+    section{max-width:1200px;margin:0 auto;padding:72px 24px}.section-head{text-align:center;margin-bottom:34px}.section-head small{color:var(--gold);letter-spacing:3px;text-transform:uppercase;font-size:10px}.section-head h2{font:38px Georgia,serif;font-weight:normal;margin:10px 0}.section-head p{color:var(--muted);font-size:13px}
+    .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.category{background:var(--paper);padding:24px 15px;text-align:center;border:1px solid var(--line);font:19px Georgia,serif;transition:.2s}.category:hover{transform:translateY(-3px);border-color:var(--gold)}
+    .products{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.product{background:var(--paper);border:1px solid var(--line);padding-bottom:17px}.product img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#eee5d8;display:block}.product-info{padding:15px 15px 0}.product-tag{font-size:9px;letter-spacing:1.5px;color:var(--gold);text-transform:uppercase}.product h3{font:19px Georgia,serif;font-weight:normal;margin:8px 0}.price{font-weight:bold;font-size:14px;margin:10px 0 14px}.product .btn{width:100%}
+    .offer{max-width:1152px;margin:0 auto;background:var(--brown);color:#fff;padding:48px 24px;text-align:center}.offer h2{font:36px Georgia,serif;font-weight:normal;margin:8px}.offer p{color:#e9ddce;font-size:13px;line-height:1.7}
+    .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.review{background:var(--paper);padding:25px;border:1px solid var(--line);line-height:1.8;color:var(--muted);font-size:13px}.stars{color:var(--gold);letter-spacing:3px}.review strong{display:block;color:var(--brown);margin-top:15px}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.about img{width:100%;height:340px;object-fit:cover}.about h2{font:38px Georgia,serif;font-weight:normal}.about p{color:var(--muted);line-height:1.9;font-size:14px}
+    .newsletter{background:#eee4d5;text-align:center;padding:48px 20px}.newsletter h2{font:32px Georgia,serif;font-weight:normal}.newsletter form{display:flex;max-width:480px;margin:20px auto 0}.newsletter input{flex:1;min-width:0;padding:14px;border:1px solid var(--line);background:white}
+    footer{background:#2e211b;color:#f6eee3;padding:45px 24px}.footer-inner{max-width:1152px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}.footer-inner p,.footer-inner a{font-size:12px;line-height:2;color:#d8cbbc}.footer-inner h3{font:20px Georgia,serif;font-weight:normal}.copyright{text-align:center;color:#bba995;font-size:10px;margin-top:35px;border-top:1px solid #59483c;padding-top:20px}
+    .cart-panel{position:fixed;right:0;top:0;height:100vh;width:min(410px,100%);background:var(--paper);z-index:30;box-shadow:-10px 0 35px #0002;padding:24px;transform:translateX(105%);transition:.25s;display:flex;flex-direction:column}.cart-panel.open{transform:translateX(0)}.cart-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.cart-head h2{font:27px Georgia,serif;font-weight:normal}.close{border:0;background:none;font-size:25px;cursor:pointer}.cart-items{overflow:auto;flex:1;padding:12px 0}.cart-row{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:13px}.cart-row button{border:0;background:none;color:#9b5b42;cursor:pointer}.cart-total{border-top:1px solid var(--line);padding:18px 0;font-weight:bold;display:flex;justify-content:space-between}.cart-note{font-size:11px;color:var(--muted);line-height:1.5}.overlay{display:none;position:fixed;inset:0;background:#0006;z-index:20}.overlay.show{display:block}
+    @media(max-width:850px){.links{display:none}.products{grid-template-columns:repeat(2,1fr)}.categories{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.reviews{grid-template-columns:1fr}.footer-inner{grid-template-columns:1fr 1fr}.hero-inner{min-height:420px}}
+    @media(max-width:480px){.nav{padding:14px}.brand{font-size:18px}.cart-btn{padding:10px}.hero{padding:0 12px}.hero-inner{min-height:420px;padding:25px}.hero h1{font-size:46px}section{padding:55px 16px}.section-head h2{font-size:32px}.products{gap:10px}.product-info{padding:12px 10px 0}.product h3{font-size:16px}.footer-inner{grid-template-columns:1fr}.newsletter form{flex-direction:column;gap:8px}}
+  </style>
+</head>
+<body>
+  <div class="announcement">LUXURY BEAUTY ESSENTIALS • NATIONWIDE DELIVERY ACROSS NIGERIA</div>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="#">SHERIVILLE BEAUTY<span>THE BEAUTY COLLECTION</span></a>
+      <div class="links"><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#about">Our Story</a><a href="#contact">Contact</a></div>
+      <button class="cart-btn" onclick="toggleCart(true)">Bag (<span id="cart-count">0</span>)</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow">Discover your everyday glow</div>
+          <h1>Beauty, in every detail.</h1>
+          <p>Thoughtful beauty essentials for your skincare, body-care and everyday self-care rituals.</p>
+          <a class="btn gold" href="#shop">Explore the collection</a>
+        </div>
+      </div>
+    </div>
+
+    <section id="categories">
+      <div class="section-head"><small>Explore</small><h2>Shop by Category</h2><p>Find the essentials for your beauty routine.</p></div>
+      <div class="categories">
+        <a class="category" href="#shop">Face Care</a><a class="category" href="#shop">Body Care</a>
+        <a class="category" href="#shop">Lip Care</a><a class="category" href="#shop">Beauty Accessories</a>
+        <a class="category" href="#shop">Sunscreen</a><a class="category" href="#shop">Fragrance</a>
+        <a class="category" href="#shop">Gift Sets</a><a class="category" href="#shop">Soaps & Washes</a>
+      </div>
+    </section>
+
+    <section id="shop">
+      <div class="section-head"><small>The edit</small><h2>Our Product Collection</h2><p>Beautiful essentials, carefully selected.</p></div>
+      <div class="products" id="product-grid"></div>
+    </section>
+
+    <div class="offer">
+      <div class="eyebrow">A little something special</div>
+      <h2>Your glow deserves a treat.</h2>
+      <p>Explore the SHERIVILLE BEAUTY collection and find your next everyday essential.</p>
+      <a class="btn gold" href="#shop">Shop the collection</a>
+    </div>
+
+    <section>
+      <div class="section-head"><small>Kind words</small><h2>Customer Love</h2><p>Sample review layout — replace with genuine customer feedback as orders come in.</p></div>
+      <div class="reviews">
+        <div class="review"><div class="stars">★★★★★</div>“A lovely collection and such a beautiful shopping experience.”<strong>— Sample customer</strong></div>
+        <div class="review"><div class="stars">★★★★★</div>“The packaging and product selection feel so thoughtful.”<strong>— Sample customer</strong></div>
+        <div class="review"><div class="stars">★★★★★</div>“I found some lovely everyday beauty essentials.”<strong>— Sample customer</strong></div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1000&q=85" alt="Elegant skincare products">
+      <div><div class="eyebrow">Our story</div><h2>Welcome to SHERIVILLE BEAUTY</h2><p>SHERIVILLE BEAUTY is a beauty destination for skincare, body care, fragrance and accessories. Our collection is designed to make everyday self-care feel special, effortless and confidently yours.</p><p>Our brand is for everyone who enjoys looking after themselves and expressing their own kind of beauty.</p></div>
+    </section>
+
+    <div class="newsletter">
+      <div class="eyebrow">Stay in the know</div><h2>Join the Beauty List</h2><p>Get updates on new arrivals and special offers.</p>
+      <form onsubmit="event.preventDefault(); alert('Thank you! Newsletter sign-up needs an email service to collect subscriptions.');"><input type="email" placeholder="Your email address" required><button class="btn" type="submit">Subscribe</button></form>
+    </div>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-inner">
+      <div><div class="brand">SHERIVILLE BEAUTY<span>THE BEAUTY COLLECTION</span></div><p>Beauty essentials for every day, and every body.</p></div>
+      <div><h3>Explore</h3><p><a href="#shop">Shop all</a><br><a href="#categories">Categories</a><br><a href="#about">About us</a></p></div>
+      <div><h3>Contact</h3><p>WhatsApp: <a href="https://wa.me/2348103817977" target="_blank" rel="noopener">+234 810 381 7977</a><br>Email: <a href="mailto:sherivillebeauty@gmail.com">sherivillebeauty@gmail.com</a><br>Delivery across Nigeria</p></div>
+    </div>
+    <div class="copyright">© <span id="year"></span> SHERIVILLE BEAUTY. All rights reserved.</div>
+  </footer>
+
+  <div class="overlay" id="overlay" onclick="toggleCart(false)"></div>
+  <aside class="cart-panel" id="cart-panel" aria-label="Shopping cart">
+    <div class="cart-head"><h2>Your Shopping Bag</h2><button class="close" onclick="toggleCart(false)" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cart-items"><p class="cart-note">Your bag is currently empty.</p></div>
+    <div class="cart-total"><span>Total</span><span id="cart-total">₦0</span></div>
+    <p class="cart-note">Delivery fee is not included. It will be confirmed separately.</p>
+    <button class="btn gold" onclick="orderWhatsApp()">Order via WhatsApp</button>
+  </aside>
+
+  <script>
+    const WHATSAPP_NUMBER = "2348103817977";
+    const products = [
+      {name:"Radiance Face Cream",price:5000,tag:"Face care",image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80"},
+      {name:"Daily Glow Body Lotion",price:4250,tag:"Body care",image:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=80"},
+      {name:"Nourishing Face Serum",price:4750,tag:"Face care",image:"https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=700&q=80"},
+      {name:"Soft Touch Lip Gloss",price:1500,tag:"Lip care",image:"https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=700&q=80"},
+      {name:"Glow Body Oil",price:4000,tag:"Body care",image:"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=80"},
+      {name:"Gentle Face Cleanser",price:3500,tag:"Face care",image:"https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=80"},
+      {name:"Everyday Beauty Set",price:8000,tag:"Gift set",image:"https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=700&q=80"},
+      {name:"Beauty Accessories Set",price:2500,tag:"Accessories",image:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=80"}
+    ];
+    const cart = [];
+    const money = n => new Intl.NumberFormat("en-NG",{style:"currency",currency:"NGN",maximumFractionDigits:0}).format(n);
+    function renderProducts(){
+      document.getElementById("product-grid").innerHTML = products.map((p,i)=>`
+        <article class="product">
+          <img src="${p.image}" alt="${p.name}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80'">
+          <div class="product-info"><div class="product-tag">${p.tag}</div><h3>${p.name}</h3><div class="price">${money(p.price)}</div><button class="btn" onclick="addToCart(${i})">Add to bag</button></div>
+        </article>`).join("");
+    }
+    function addToCart(index){const existing=cart.find(x=>x.index===index);if(existing)existing.qty++;else cart.push({index,qty:1});renderCart();toggleCart(true);}
+    function removeFromCart(index){const i=cart.findIndex(x=>x.index===index);if(i>-1)cart.splice(i,1);renderCart();}
+    function renderCart(){
+      const count=cart.reduce((s,x)=>s+x.qty,0),total=cart.reduce((s,x)=>s+products[x.index].price*x.qty,0);
+      document.getElementById("cart-count").textContent=count;document.getElementById("cart-total").textContent=money(total);
+      document.getElementById("cart-items").innerHTML=cart.length?cart.map(x=>`<div class="cart-row"><div><strong>${products[x.index].name}</strong><br>${x.qty} × ${money(products[x.index].price)}</div><div><strong>${money(products[x.index].price*x.qty)}</strong><br><button onclick="removeFromCart(${x.index})">Remove</button></div></div>`).join(""):'<p class="cart-note">Your bag is currently empty.</p>';
+    }
+    function toggleCart(open){document.getElementById("cart-panel").classList.toggle("open",open);document.getElementById("overlay").classList.toggle("show",open);}
+    function orderWhatsApp(){
+      if(!cart.length){alert("Your shopping bag is empty. Add a product first.");return;}
+      const lines=cart.map(x=>`${products[x.index].name} × ${x.qty} — ${money(products[x.index].price*x.qty)}`);
+      const total=cart.reduce((s,x)=>s+products[x.index].price*x.qty,0);
+      const message=`Hello SHERIVILLE BEAUTY! I would like to place an order:\n\n${lines.join("\n")}\n\nTotal: ${money(total)}\nDelivery fee: Please confirm.\n\nPlease let me know the next steps.`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,"_blank","noopener");
+    }
+    document.getElementById("year").textContent=new Date().getFullYear();
+    renderProducts();renderCart();
+  </script>
+</body>
+</html>
